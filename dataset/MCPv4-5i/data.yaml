@@ -1,0 +1,13 @@
+train: E:/YOLO/ultralytics-yolo11-main/dataset/MCPv4-5i/train/images
+val: E:/YOLO/ultralytics-yolo11-main/dataset/MCPv4-5i/valid/images
+test: E:/YOLO/ultralytics-yolo11-main/dataset/MCPv4-5i/test/images
+
+nc: 5
+names: ['Aphids', 'Bollworm', 'Phenacoccus', 'Wereng coklat', 'Whiteflies']
+
+roboflow:
+  workspace: yolo-dv5qa
+  project: melon-cantaloupe-pest-6f54t-pamxj
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yolo-dv5qa/melon-cantaloupe-pest-6f54t-pamxj/dataset/5
